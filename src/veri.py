@@ -160,6 +160,8 @@ def pencere_dataset(X, y, wells, window: int = 33, batch_size: int = 1024,
     (window, n_özellik) pencereyi anında üreten tf.data akışı. Bellekte pencere kopyası tutmaz.
     Kuyu kenarlarında kenar değeri tekrarlanır; pencere asla iki kuyuyu karıştırmaz.
     X, y, wells kuyu+derinlik sıralı olmalı (temizle() bu sırayı garanti eder)."""
+    if window < 1 or window % 2 == 0:
+        raise ValueError(f"window pozitif tek sayı olmalı (ör. 33), gelen: {window}")
     import tensorflow as tf
 
     half = window // 2

@@ -15,9 +15,10 @@ _LABELS = np.arange(C.N_CLASSES)
 
 def skorlar(y_true, y_pred) -> dict:
     """Ana metrik macro F1 (dengesiz veride accuracy yanıltıcı)."""
+    labels = np.unique(y_true)
     return {"acc": round(accuracy_score(y_true, y_pred), 4),
-            "macro_f1": round(f1_score(y_true, y_pred, average="macro"), 4),
-            "weighted_f1": round(f1_score(y_true, y_pred, average="weighted"), 4)}
+            "macro_f1": round(f1_score(y_true, y_pred, labels=labels, average="macro", zero_division=0), 4),
+            "weighted_f1": round(f1_score(y_true, y_pred, labels=labels, average="weighted", zero_division=0), 4)}
 
 
 def rapor(y_true, y_pred):

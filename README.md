@@ -85,6 +85,7 @@ force2020-litoloji/
 │   ├── 01_baseline_xgboost.ipynb  # baseline
 │   ├── 02_mlp.ipynb               # MLP + hiperparametre deney şablonu
 │   ├── 03_cnn1d.ipynb             # 1D-CNN (derinlik penceresi)
+│   ├── 04_sizinti_analizi.ipynb   # veri sızıntısı (rastgele vs kuyu bazlı bölme)
 │   └── 99_sonuclar.ipynb          # ekibin tüm deneyleri tek tabloda
 ├── scripts/
 │   └── temizleme_karsilastir.py   # temizleme seçeneklerini XGBoost ile karşılaştırır
