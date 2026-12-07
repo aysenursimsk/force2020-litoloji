@@ -1,0 +1,14 @@
+deney,n_layers,units,act,dropout,l2,optimizer,lr,class_weight,epochs,val_acc,val_macro_f1,val_weighted_f1
+lr_1e-2,3,128,relu,0.3,0.0001,adam,0.01,True,10,0.5157,0.3769,0.5858
+katman_1,1,128,relu,0.3,0.0001,adam,0.001,True,8,0.517,0.3634,0.5737
+katman_5,5,128,relu,0.3,0.0001,adam,0.001,True,15,0.5002,0.3592,0.5662
+noron_256,3,256,relu,0.3,0.0001,adam,0.001,True,13,0.5304,0.3573,0.5898
+duzenlilestirmesiz,3,128,relu,0.0,0.0,adam,0.001,True,7,0.5672,0.3546,0.6126
+act_tanh,3,128,tanh,0.3,0.0001,adam,0.001,True,17,0.5449,0.3505,0.5935
+cw_yok,3,128,relu,0.3,0.0001,adam,0.001,False,6,0.7375,0.3338,0.716
+lr_1e-4,3,128,relu,0.3,0.0001,adam,0.0001,True,30,0.4742,0.3266,0.545
+noron_64,3,64,relu,0.3,0.0001,adam,0.001,True,23,0.5048,0.3216,0.5747
+act_elu,3,128,elu,0.3,0.0001,adam,0.001,True,17,0.5101,0.3168,0.5744
+temel,3,128,relu,0.3,0.0001,adam,0.001,True,8,0.4561,0.3092,0.5332
+opt_sgd,3,128,relu,0.3,0.0001,sgd,0.001,True,30,0.4543,0.2992,0.5275
+opt_rmsprop,3,128,relu,0.3,0.0001,rmsprop,0.001,True,6,0.4617,0.2953,0.5361
