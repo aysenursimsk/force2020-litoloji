@@ -1,0 +1,2 @@
+tarih,kim,deney,model,ayarlar,epoch,acc,macro_f1,weighted_f1,not
+2026-12-08 00:21,,baseline_es,XGBoost,"{""n_estimators"": 300, ""max_depth"": 8, ""learning_rate"": 0.1, ""early_stopping_rounds"": 20}",51,0.7504,0.438,0.7279,early stopping baseline | val macro_f1=0.3464
