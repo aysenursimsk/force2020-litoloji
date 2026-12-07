@@ -1,2 +1,0 @@
-tarih,kim,deney,model,ayarlar,epoch,acc,macro_f1,weighted_f1,not
-2026-12-08 00:15,aleyna,mlp_lr_1e-2,MLP,"{""n_layers"": 3, ""units"": 128, ""act"": ""relu"", ""dropout"": 0.3, ""l2"": 0.0001, ""optimizer"": ""adam"", ""lr"": 0.01, ""class_weight"": true}",10,0.4689,0.3023,0.5415,val macro_f1=0.3769 (doğrulama kazananı)
