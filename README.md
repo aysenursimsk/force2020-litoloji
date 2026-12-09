@@ -86,7 +86,8 @@ force2020-litoloji/
 │   ├── 02_mlp.ipynb               # MLP + hiperparametre deney şablonu
 │   ├── 03_cnn1d.ipynb             # 1D-CNN (derinlik penceresi)
 │   ├── 04_sizinti_analizi.ipynb   # veri sızıntısı (rastgele vs kuyu bazlı bölme)
-│   └── 99_sonuclar.ipynb          # ekibin tüm deneyleri tek tabloda
+│   ├── 05_ek_deneyler_ve_bigru.ipynb # Hafta 7/10 ek deneyleri + Conv1D-BiGRU/LSTM
+│   └── 99_sonuclar.ipynb          # ekibin tüm deneyleri tek tabloda + grafikler
 ├── scripts/
 │   └── temizleme_karsilastir.py   # temizleme seçeneklerini XGBoost ile karşılaştırır
 ├── sonuclar/            # deneyler_<ad>.csv — herkesin kendi dosyası (commit edilir)
