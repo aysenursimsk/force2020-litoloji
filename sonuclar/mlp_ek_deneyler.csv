@@ -1,0 +1,4 @@
+deney,not,epochs,val_acc,val_macro_f1,val_weighted_f1
+sigmoid_8kat_bn_yok,"8 katman sigmoid SGD, BN=False",15,0.0193,0.0034,0.0007
+sigmoid_8kat_bn_var,"8 katman sigmoid SGD, BN=True",15,0.5302,0.3226,0.5926
+mlp_lr1e-2_noise0.05,GaussianNoise(0.05) veri artırma,7,0.5157,0.3344,0.5779
