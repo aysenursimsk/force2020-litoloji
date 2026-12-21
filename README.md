@@ -3,7 +3,7 @@
 Sakarya Üniversitesi **ISE 469 Derin Öğrenmeye Giriş** dönem projesi.
 
 Petrol kuyularında derinlik boyunca ölçülen loglardan (gamma ışını, yoğunluk, rezistivite…) o derinlikteki
-kayaç türünü (12 sınıf: şeyl, kumtaşı, kireçtaşı…) tahmin ediyoruz ve **XGBoost**, **MLP** ve **1D-CNN**
+kayaç türünü (12 sınıf: şeyl, kumtaşı, kireçtaşı…) tahmin ediyoruz ve **XGBoost**, **MLP**, **1D-CNN** ve **CNN-BiGRU/BiLSTM**
 yaklaşımlarını karşılaştırıyoruz.
 
 - **Veri:** [FORCE 2020 Machine Predicted Lithology](https://github.com/bolgebrygg/Force-2020-Machine-Learning-competition) (CC BY 4.0)
@@ -77,7 +77,7 @@ force2020-litoloji/
 ├── src/
 │   ├── config.py        # yollar, veri adresleri, özellikler, sınıf adları
 │   ├── veri.py          # indirme, temizleme, kuyu bazlı bölme, ön işleme, CNN pencereleri
-│   ├── modeller.py      # build_mlp, build_cnn1d (Keras)
+│   ├── modeller.py      # build_mlp, build_cnn1d, build_cnn_birnn (Keras)
 │   ├── egitim.py        # sınıf ağırlıkları, EarlyStopping'li fit
 │   └── degerlendir.py   # skorlar, rapor, confusion matrix, öğrenme eğrisi, kuyu grafiği, deney kaydı
 ├── notebooks/
@@ -89,8 +89,9 @@ force2020-litoloji/
 │   ├── 05_ek_deneyler_ve_bigru.ipynb # Hafta 7/10 ek deneyleri + Conv1D-BiGRU/LSTM
 │   └── 99_sonuclar.ipynb          # ekibin tüm deneyleri tek tabloda + grafikler
 ├── scripts/
-│   └── temizleme_karsilastir.py   # temizleme seçeneklerini XGBoost ile karşılaştırır
-├── sonuclar/            # deneyler_<ad>.csv — herkesin kendi dosyası (commit edilir)
+│   ├── temizleme_karsilastir.py   # temizleme seçeneklerini XGBoost ile karşılaştırır
+│   └── sunum_grafikleri.py        # 5-6 slaytlık sunum görsellerini ve özet tabloyu üretir
+├── sonuclar/            # deneyler_*.csv, hiperparametre tabloları ve sunum/ görselleri
 ├── data/                # veri buraya iner (git'e girmez)
 └── requirements.txt
 ```
